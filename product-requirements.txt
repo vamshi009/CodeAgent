@@ -1,0 +1,34 @@
+Coding Assignment Instructions - Codebase Analysis using LLM
+
+Objective:
+The goal of this coding challenge is to develop a program capable of analyzing a given codebase, extracting relevant knowledge, and generating structured outputs using a Large Language Model (LLM) of your choice.The focus of this challenge is to explore effective methodologies for code analysis and LLM integration while adhering to best practices.
+
+Requirements:
+Codebase Selection:
+Use the GitHub project  https://github.com/codejsha/spring-rest-sakila as the primary codebase for analysis.
+
+Program Development:
+    1. Develop a mechanism to read and process the selected codebase efficiently.
+    2. Implement a method to feed the processed code to the LLM, ensuring it adheres to token limits.
+    3. Choose a suitable LLM for code comprehension and knowledge extraction.
+    4. Utilize libraries such as Langchain or LlamaIndex to facilitate interaction between the code and the LLM.
+
+Knowledge Extraction:
+
+System should be able to answer the following questions about the codebase:
+    Extract and structure relevant insights from the codebase, including:
+    A high-level overview of the projects purpose and functionality.
+    Key methods, method signatures, and descriptions.
+    Code complexity and other noteworthy aspects.
+    Ensure the extracted knowledge is structured in a well-organized, readable, and easily consumable JSON format.
+
+Best Practices:
+    Maintain efficient code processing without exceeding token limits.
+    Structure the output from the LLM in a way that is consistent and machine-readable.
+    Expected Deliverables:
+    Source Code:
+    The complete code for the developed program, including components for code reading, LLM integration, and knowledge extraction.
+    Structured Output:
+    A JSON file containing the structured representation of the extracted knowledge.
+Documentation:
+    A README file describing the approach, methodologies employed, best practices considered, and any assumptions or limitations.

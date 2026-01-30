@@ -1,0 +1,15 @@
+# Web framework for the API
+Flask
+
+# For cloning git repositories
+GitPython
+
+# Core frameworks for LLM orchestration and RAG
+langchain
+langchain-openai
+langgraph
+llama-index
+llama-index-llms-llamacpp
+
+# OpenAI API client
+openai
