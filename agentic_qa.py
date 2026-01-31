@@ -69,7 +69,7 @@ class AgenticQA:
             reduced_context = context
 
         prompt = f"Given the following code context, answer the question: {question}\n\nContext:\n{reduced_context}"
-        prompt = ' '.join(prompt.split()[:60])
+        prompt = ' '.join(prompt.split()[:120])
         print("prompt being ised is ", prompt)
         print("total no of words in orompt ", len(prompt.split()))
         output = self.llm.llm(prompt=prompt, max_tokens=512, temperature=0.2)
@@ -90,7 +90,7 @@ class AgenticQA:
             f"Given the following answer and context, critique the answer for correctness, completeness, and clarity. "
             f"Suggest improvements if necessary.\n\nQuestion: {question}\n\nContext: {context}\n\nAnswer: {answer}"
         )
-        prompt = ' '.join(prompt.split()[:60])
+        prompt = ' '.join(prompt.split()[:120])
         critique = self.llm.llm(prompt=prompt, max_tokens=512, temperature=0.2)
         critique = critique["choices"][0]["text"] if "choices" in critique else critique.get("text", "")
         critique = critique.strip()
@@ -109,7 +109,7 @@ class AgenticQA:
             f"Incorporate the critique and ensure the answer is clear, correct, and complete.\n\n"
             f"Question: {question}\n\nCritique: {critique}\n\nInitial Answer: {initial_answer}"
         )
-        prompt = ' '.join(prompt.split()[:60])
+        prompt = ' '.join(prompt.split()[:120])
         final_answer = self.llm.llm(prompt=prompt, max_tokens=512, temperature=0.2)
         final_answer = final_answer["choices"][0]["text"] if "choices" in final_answer else final_answer.get("text", "")
         final_answer = final_answer.strip()

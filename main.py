@@ -11,7 +11,7 @@ index = construct_index_with_native_parser(CODEBASE_URL)
 
 # Configure to use a local Llama model.
 # IMPORTANT: Replace "/path/to/your/local/model.gguf" with the actual path to your model file.
-llm = LLMInterface(use_local_model=True, local_model_path="llama-2-7b-chat.Q4_K_M.gguf")
+llm = LLMInterface(use_local_model=True, local_model_path="llama-2-7b-chat.Q4_K_M.gguf", use_ollama=True)
 AgenticQA_object = AgenticQA(llm, index)
 
 
